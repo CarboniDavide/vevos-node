@@ -1,0 +1,28 @@
+{
+  "name": "vevos",
+  "version": "0.0.0",
+  "description": "Server-side OpenID Connect client for Vevos",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CarboniDavide/vevos-node.git"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "jose": "^6.3.1",
+    "openid-client": "^5.7.1"
+  }
+}
